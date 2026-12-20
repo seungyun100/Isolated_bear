@@ -1,5 +1,5 @@
 # Centralized paths for Shikoku RSF, iSSF and connectivity analysis.
-# Run from the repository root, or set SHIKOKU_PROJECT_ROOT.
+# Run from the repository root, or set SHIKOKU_PROJECT_ROOT. 
 
 project_dir <- normalizePath(
   Sys.getenv("SHIKOKU_PROJECT_ROOT", unset=Sys.getenv("RSF_PROJECT_ROOT", unset=".")),
