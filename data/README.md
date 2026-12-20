@@ -14,8 +14,7 @@ and movement simulation analyses.
 
 All layers are provided in GeoTIFF format at a nominal spatial
 resolution of 100 m. Focal radii and spatial extents differ among
-analyses. File information and MD5 checksums are provided in
-`predictors/manifest.csv`.
+analyses.
 
 GPS tracking and camera-trap data are not publicly available due to
 conservation concerns for this highly threatened bear population
